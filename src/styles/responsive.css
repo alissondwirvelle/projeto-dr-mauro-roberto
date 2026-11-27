@@ -410,11 +410,17 @@
   }
 
   .hero-layout {
-    gap: 28px;
+    gap: clamp(16px, 4vw, 24px);
   }
 
   .hero-portrait-frame {
-    width: min(100%, 360px);
+    width: 100vw;
+    max-width: none;
+    margin-inline: calc(50% - 50vw);
+  }
+
+  .hero-portrait {
+    border-radius: 0;
   }
 
   .hero-eyebrow {
