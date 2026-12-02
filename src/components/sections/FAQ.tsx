@@ -7,7 +7,7 @@ import {
 
 const faqs = [
   [
-    "Atende por plano de saúde ou emite recibo para reembolso?",
+    "Quanto tempo dura uma sessão de fisioterapia?",
     "Informação a confirmar: os planos atendidos e as condições de emissão de recibo para reembolso serão informados pelo profissional.",
   ],
   [
