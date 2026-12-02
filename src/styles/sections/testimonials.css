@@ -99,6 +99,10 @@
   font-size: 12px;
 }
 
+.testimonial-card>div>span:last-child {
+  font-weight: 600;
+}
+
 .patient-avatar {
   width: 37px;
   height: 37px;
