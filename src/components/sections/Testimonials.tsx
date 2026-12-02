@@ -4,21 +4,21 @@ import { ChevronLeft, ChevronRight, Quote, UserRound } from "lucide-react";
 const testimonials = [
   {
     id: 1,
-    quote: "[Espaço reservado para um depoimento real, publicado após confirmação e autorização do paciente.]",
-    name: "[Nome do paciente]",
-    caption: "Depoimento a inserir",
+    quote:
+      "Minha experiência foi incrível! No começo, tinha receio de fazer o tratamento, mas depois percebi que deveria ter começado antes. Fiquei muito satisfeito com o atendimento do Mauro e recomendo!",
+    name: "Maycon Roberto",
   },
   {
     id: 2,
-    quote: "[Espaço reservado para um depoimento real, publicado após confirmação e autorização do paciente.]",
-    name: "[Nome do paciente]",
-    caption: "Depoimento a inserir",
+    quote:
+      "Gostei muito do cuidado e da atenção durante todo o atendimento. O Mauro demonstrou preocupação em entender meu caso, conduziu o tratamento com profissionalismo e pontualidade e me fez sentir segura e bem acolhida.",
+    name: "Marta dos Santos",
   },
   {
     id: 3,
-    quote: "[Espaço reservado para um depoimento real, publicado após confirmação e autorização do paciente.]",
-    name: "[Nome do paciente]",
-    caption: "Depoimento a inserir",
+    quote:
+      "Recomendo o atendimento do Mauro sem dúvidas! Além de ser um excelente profissional, é muito cuidadoso e atencioso. Gostei tanto da experiência que já agendei meu retorno.",
+    name: "Marcos Silva",
   },
 ] as const;
 
@@ -49,7 +49,7 @@ export function Testimonials() {
                   <UserRound size={19} />
                 </span>
                 <span>
-                  {testimonial.name}<small>{testimonial.caption}</small>
+                  {testimonial.name}
                 </span>
               </div>
             </article>
@@ -110,7 +110,7 @@ export function Testimonials() {
                       <UserRound size={19} />
                     </span>
                     <span>
-                      {testimonial.name}<small>{testimonial.caption}</small>
+                      {testimonial.name}
                     </span>
                   </div>
                 </article>
