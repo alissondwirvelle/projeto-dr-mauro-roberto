@@ -8,23 +8,23 @@ import {
 const faqs = [
   [
     "Quanto tempo dura uma sessão de fisioterapia?",
-    "Informação a confirmar: os planos atendidos e as condições de emissão de recibo para reembolso serão informados pelo profissional.",
+    "As sessões de fisioterapia duram, em média, 40 minutos. Esse tempo é dedicado ao atendimento individualizado, respeitando as necessidades e os objetivos de cada paciente.",
   ],
   [
     "Como funciona a primeira sessão de avaliação?",
-    "Conteúdo provisório: a primeira avaliação envolve uma conversa sobre suas queixas e uma avaliação fisioterapêutica para orientar o tratamento. Os detalhes serão confirmados pelo profissional.",
+    "Na primeira sessão, é realizada uma avaliação individualizada para compreender a origem da lesão ou condição apresentada, o histórico de saúde e os fatores que podem estar relacionados ao quadro. Com essas informações, é possível definir um plano de tratamento adequado às necessidades de cada paciente.",
   ],
   [
     "Quantas sessões serão necessárias para o meu caso?",
-    "Conteúdo provisório: a quantidade e a frequência das sessões dependem da avaliação individual e da evolução do tratamento. A orientação será confirmada na avaliação.",
+    "A quantidade de sessões varia de acordo com a condição apresentada, a complexidade do caso e a evolução de cada paciente. A frequência e a duração do tratamento são definidas conforme a resposta ao acompanhamento e as necessidades individuais.",
   ],
   [
     "É necessário encaminhamento médico?",
-    "Informação a confirmar: a necessidade de encaminhamento e de documentos será esclarecida pelo profissional antes do atendimento.",
+    "Não. Você pode procurar atendimento fisioterapêutico diretamente, sem a necessidade de encaminhamento médico prévio.",
   ],
   [
     "Como agendar o atendimento domiciliar?",
-    "Conteúdo provisório: entre em contato pelo WhatsApp para consultar as regiões atendidas e a disponibilidade. As condições do atendimento serão confirmadas pelo profissional.",
+    "Para agendar um atendimento domiciliar, basta entrar em contato pelo WhatsApp. Vamos verificar a disponibilidade e combinar a data mais próxima, de acordo com sua necessidade e a agenda de atendimento.",
   ],
 ];
 
