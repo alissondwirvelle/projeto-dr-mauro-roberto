@@ -1,7 +1,7 @@
 import { House, MapPin } from "lucide-react";
 import { AppointmentButton } from "@/components/AppointmentButton";
 import { clinicAddress, clinicMapsUrl } from "@/lib/contact";
-import salaDeFisio from "@/assets/images/sala-de-fisio.png";
+import salaDeFisio from "@/assets/images/sala-de-fisio.webp";
 
 export function Attendance() {
   return (
@@ -23,6 +23,7 @@ export function Attendance() {
                 className="presence-image-photo"
                 src={salaDeFisio}
                 alt="Imagem ilustrativa de uma sala de fisioterapia, não necessariamente do local de atendimento."
+                loading="lazy"
               />
             </div>
             <div className="location-copy">
