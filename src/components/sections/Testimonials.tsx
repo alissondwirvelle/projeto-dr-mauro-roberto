@@ -116,6 +116,8 @@ export function Testimonials() {
                 </article>
               ))}
             </div>
+          </div>
+          <div className="testimonial-carousel-controls">
             <button
               type="button"
               className="testimonial-carousel-arrow testimonial-carousel-arrow-prev"
@@ -127,6 +129,18 @@ export function Testimonials() {
             >
               <ChevronLeft aria-hidden="true" />
             </button>
+            <div className="testimonial-carousel-indicators" aria-label="Selecionar depoimento">
+              {testimonials.map((testimonial, index) => (
+                <button
+                  type="button"
+                  key={testimonial.id}
+                  className={testimonialIndex === index ? "is-active" : ""}
+                  aria-label={`Ir para o depoimento ${index + 1}`}
+                  aria-current={testimonialIndex === index ? "true" : undefined}
+                  onClick={() => setTestimonialIndex(index)}
+                />
+              ))}
+            </div>
             <button
               type="button"
               className="testimonial-carousel-arrow testimonial-carousel-arrow-next"
@@ -138,18 +152,6 @@ export function Testimonials() {
             >
               <ChevronRight aria-hidden="true" />
             </button>
-          </div>
-          <div className="testimonial-carousel-indicators" aria-label="Selecionar depoimento">
-            {testimonials.map((testimonial, index) => (
-              <button
-                type="button"
-                key={testimonial.id}
-                className={testimonialIndex === index ? "is-active" : ""}
-                aria-label={`Ir para o depoimento ${index + 1}`}
-                aria-current={testimonialIndex === index ? "true" : undefined}
-                onClick={() => setTestimonialIndex(index)}
-              />
-            ))}
           </div>
         </div>
       </div>
