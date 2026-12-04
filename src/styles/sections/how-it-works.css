@@ -29,7 +29,7 @@
   padding-top: 26px;
 }
 
-html.reveal-ready .process-section .process-content>.section-action {
+.reveal-ready .process-section .process-content>.section-action {
   opacity: 0;
   transform: translateY(12px);
   transition:
@@ -42,8 +42,8 @@ html.reveal-ready .process-section .process-content>.section-action {
   transform: translateY(0);
 }
 
-html.reveal-ready .process-section .process-content .process-grid>.process-step.reveal-item,
-html.reveal-ready .process-section .process-content .process-carousel-step.reveal-item {
+.reveal-ready .process-section .process-content .process-grid>.process-step.reveal-item,
+.reveal-ready .process-section .process-content .process-carousel-step.reveal-item {
   opacity: 0;
   transform: translateY(12px);
   transition:

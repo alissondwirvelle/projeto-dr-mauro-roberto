@@ -81,6 +81,42 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   useEffect(() => {
+    const navigationEntry = performance.getEntriesByType("navigation")[0] as
+      | PerformanceNavigationTiming
+      | undefined;
+
+    if (navigationEntry?.type !== "reload") return;
+
+    const previousScrollRestoration = window.history.scrollRestoration;
+    window.history.scrollRestoration = "manual";
+    window.history.replaceState(
+      window.history.state,
+      "",
+      `${window.location.pathname}${window.location.search}`,
+    );
+
+    const resetToTop = () =>
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    resetToTop();
+    let secondAnimationFrame: number | undefined;
+    const animationFrame = requestAnimationFrame(() => {
+      resetToTop();
+      secondAnimationFrame = requestAnimationFrame(() => {
+        resetToTop();
+        window.history.scrollRestoration = previousScrollRestoration;
+      });
+    });
+
+    return () => {
+      cancelAnimationFrame(animationFrame);
+      if (secondAnimationFrame !== undefined) {
+        cancelAnimationFrame(secondAnimationFrame);
+      }
+      window.history.scrollRestoration = previousScrollRestoration;
+    };
+  }, []);
+
+  useEffect(() => {
     if (
       typeof IntersectionObserver === "undefined" ||
       window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -92,7 +128,7 @@ function Index() {
     let revealReady = false;
     const observer = new IntersectionObserver(
       (entries) => {
-        if (entries.length > 0 && !revealReady) {
+        if (entries.some((entry) => entry.isIntersecting) && !revealReady) {
           revealRoot.classList.add("reveal-ready");
           revealReady = true;
         }

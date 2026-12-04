@@ -11,10 +11,10 @@
   animation: none;
 }
 
-html.reveal-ready .about-grid .about-image,
-html.reveal-ready .about-copy h2,
-html.reveal-ready .about-description p,
-html.reveal-ready .about-copy>.appointment-button {
+.reveal-ready .about-grid .about-image,
+.reveal-ready .about-copy h2,
+.reveal-ready .about-description p,
+.reveal-ready .about-copy>.appointment-button {
   opacity: 0;
   transform: translateY(10px);
   transition:
@@ -22,7 +22,7 @@ html.reveal-ready .about-copy>.appointment-button {
     transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-html.reveal-ready .about-grid .about-image {
+.reveal-ready .about-grid .about-image {
   transform: translateX(-14px);
 }
 

@@ -29,11 +29,11 @@
   animation: none;
 }
 
-html.reveal-ready .contact-section .contact-content>.eyebrow,
-html.reveal-ready .contact-section .contact-content>h2,
-html.reveal-ready .contact-section .contact-content>p,
-html.reveal-ready .contact-section .contact-content>.appointment-button,
-html.reveal-ready .contact-section .contact-details>div {
+.reveal-ready .contact-section .contact-content>.eyebrow,
+.reveal-ready .contact-section .contact-content>h2,
+.reveal-ready .contact-section .contact-content>p,
+.reveal-ready .contact-section .contact-content>.appointment-button,
+.reveal-ready .contact-section .contact-details>div {
   opacity: 0;
   transform: translateY(12px);
   transition:

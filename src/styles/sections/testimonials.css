@@ -13,9 +13,9 @@
   font-weight: 800;
 }
 
-html.reveal-ready .testimonial-section .testimonial-content .section-heading>.eyebrow,
-html.reveal-ready .testimonial-section .testimonial-content .section-heading>h2,
-html.reveal-ready .testimonial-section .testimonial-content .section-heading>p {
+.reveal-ready .testimonial-section .testimonial-content .section-heading>.eyebrow,
+.reveal-ready .testimonial-section .testimonial-content .section-heading>h2,
+.reveal-ready .testimonial-section .testimonial-content .section-heading>p {
   opacity: 0;
   transform: translateY(12px);
   transition:
@@ -38,8 +38,8 @@ html.reveal-ready .testimonial-section .testimonial-content .section-heading>p {
   transition-delay: 120ms;
 }
 
-html.reveal-ready .testimonial-section .testimonial-grid>.testimonial-card.reveal-item,
-html.reveal-ready .testimonial-section .testimonial-carousel-card.reveal-item {
+.reveal-ready .testimonial-section .testimonial-grid>.testimonial-card.reveal-item,
+.reveal-ready .testimonial-section .testimonial-carousel-card.reveal-item {
   opacity: 0;
   transform: translateY(12px);
   transition:

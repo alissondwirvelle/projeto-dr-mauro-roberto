@@ -10,8 +10,8 @@
   animation: none;
 }
 
-html.reveal-ready .faq-section .faq-content>.section-heading,
-html.reveal-ready .faq-section .faq-content>.faq-list {
+.reveal-ready .faq-section .faq-content>.section-heading,
+.reveal-ready .faq-section .faq-content>.faq-list {
   opacity: 0;
   transform: translateY(12px);
   transition:

@@ -27,8 +27,8 @@
   font-weight: 800;
 }
 
-html.reveal-ready .location-section .location-heading>div,
-html.reveal-ready .location-section .location-heading>p {
+.reveal-ready .location-section .location-heading>div,
+.reveal-ready .location-section .location-heading>p {
   opacity: 0;
   transform: translateY(12px);
   transition:
@@ -46,7 +46,7 @@ html.reveal-ready .location-section .location-heading>p {
   transition-delay: 60ms;
 }
 
-html.reveal-ready .location-grid>.reveal-item {
+.reveal-ready .location-grid>.reveal-item {
   opacity: 0;
   transform: translateY(12px);
   transition:

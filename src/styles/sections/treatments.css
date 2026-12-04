@@ -149,9 +149,9 @@
   margin-left: auto;
 }
 
-html.reveal-ready .treatment-section .treatment-heading>.eyebrow,
-html.reveal-ready .treatment-section .treatment-heading>h2,
-html.reveal-ready .treatment-section .treatment-heading>p {
+.reveal-ready .treatment-section .treatment-heading>.eyebrow,
+.reveal-ready .treatment-section .treatment-heading>h2,
+.reveal-ready .treatment-section .treatment-heading>p {
   opacity: 0;
   translate: 0 12px;
 }
@@ -170,12 +170,12 @@ html.reveal-ready .treatment-section .treatment-heading>p {
   animation-delay: 120ms;
 }
 
-html.reveal-ready .treatment-section .treatment-grid>.treatment-card.reveal-item {
+.reveal-ready .treatment-section .treatment-grid>.treatment-card.reveal-item {
   opacity: 0;
   translate: 0 12px;
 }
 
-html.reveal-ready .treatment-section .home-treatment.reveal-item {
+.reveal-ready .treatment-section .home-treatment.reveal-item {
   opacity: 0;
   translate: 0 12px;
 }
