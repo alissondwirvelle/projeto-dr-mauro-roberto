@@ -159,15 +159,15 @@
 .treatment-section .treatment-content.is-visible .treatment-heading>.eyebrow,
 .treatment-section .treatment-content.is-visible .treatment-heading>h2,
 .treatment-section .treatment-content.is-visible .treatment-heading>p {
-  animation: treatment-reveal 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: treatment-reveal 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .treatment-section .treatment-content.is-visible .treatment-heading>h2 {
-  animation-delay: 60ms;
+  animation-delay: 80ms;
 }
 
 .treatment-section .treatment-content.is-visible .treatment-heading>p {
-  animation-delay: 120ms;
+  animation-delay: 160ms;
 }
 
 .reveal-ready .treatment-section .treatment-grid>.treatment-card.reveal-item {
@@ -181,28 +181,28 @@
 }
 
 .treatment-section .home-treatment.reveal-item.is-visible {
-  animation: treatment-reveal 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
-  animation-delay: 80ms;
+  animation: treatment-reveal 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: 120ms;
 }
 
 .treatment-section .treatment-grid>.treatment-card.reveal-item.is-visible {
-  animation: treatment-reveal 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: treatment-reveal 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .treatment-section .treatment-grid>.treatment-card.reveal-item:nth-child(2) {
-  animation-delay: 80ms;
+  animation-delay: 120ms;
 }
 
 .treatment-section .treatment-grid>.treatment-card.reveal-item:nth-child(3) {
-  animation-delay: 160ms;
-}
-
-.treatment-section .treatment-grid>.treatment-card.reveal-item:nth-child(4) {
   animation-delay: 240ms;
 }
 
+.treatment-section .treatment-grid>.treatment-card.reveal-item:nth-child(4) {
+  animation-delay: 360ms;
+}
+
 .treatment-section .treatment-grid>.treatment-card.reveal-item:nth-child(5) {
-  animation-delay: 320ms;
+  animation-delay: 480ms;
 }
 
 @keyframes treatment-reveal {
