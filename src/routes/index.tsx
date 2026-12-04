@@ -140,7 +140,10 @@ function Index() {
           }
         });
       },
-      { threshold: 0.08 },
+      {
+        rootMargin: "0px 0px -64px 0px",
+        threshold: 0.08,
+      },
     );
     document
       .querySelectorAll(".reveal, .reveal-item")
