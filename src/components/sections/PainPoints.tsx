@@ -42,7 +42,7 @@ export function PainPoints() {
         </div>
         <div className="pain-grid">
           {pains.map((item) => (
-            <article className="pain-card" key={item.title}>
+            <article className="pain-card reveal-item" key={item.title}>
               <item.icon strokeWidth={1.3} />
               <h3>{item.title}</h3>
               <p>{item.text}</p>

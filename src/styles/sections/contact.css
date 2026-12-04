@@ -29,16 +29,16 @@
   animation: none;
 }
 
-.contact-section .contact-content>.eyebrow,
-.contact-section .contact-content>h2,
-.contact-section .contact-content>p,
-.contact-section .contact-content>.appointment-button,
-.contact-section .contact-details>div {
+html.reveal-ready .contact-section .contact-content>.eyebrow,
+html.reveal-ready .contact-section .contact-content>h2,
+html.reveal-ready .contact-section .contact-content>p,
+html.reveal-ready .contact-section .contact-content>.appointment-button,
+html.reveal-ready .contact-section .contact-details>div {
   opacity: 0;
   transform: translateY(12px);
   transition:
-    opacity 520ms cubic-bezier(0.22, 1, 0.36, 1),
-    transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .contact-section .contact-content.is-visible>.eyebrow,
@@ -51,23 +51,23 @@
 }
 
 .contact-section .contact-content.is-visible>h2 {
-  transition-delay: 100ms;
+  transition-delay: 60ms;
 }
 
 .contact-section .contact-content.is-visible>p {
-  transition-delay: 200ms;
+  transition-delay: 120ms;
 }
 
 .contact-section .contact-content.is-visible>.appointment-button {
-  transition-delay: 300ms;
+  transition-delay: 180ms;
 }
 
 .contact-section .contact-content.is-visible .contact-details>div:nth-child(1) {
-  transition-delay: 420ms;
+  transition-delay: 240ms;
 }
 
 .contact-section .contact-content.is-visible .contact-details>div:nth-child(2) {
-  transition-delay: 520ms;
+  transition-delay: 300ms;
 }
 
 .contact-section .appointment-button {

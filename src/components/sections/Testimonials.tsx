@@ -41,7 +41,7 @@ export function Testimonials() {
         </div>
         <div className="testimonial-grid">
           {testimonials.map((testimonial) => (
-            <article className="testimonial-card" key={testimonial.id}>
+            <article className="testimonial-card reveal-item" key={testimonial.id}>
               <Quote strokeWidth={1.4} />
               <p>{testimonial.quote}</p>
               <div>
@@ -98,7 +98,7 @@ export function Testimonials() {
             >
               {testimonials.map((testimonial, index) => (
                 <article
-                  className="testimonial-card testimonial-carousel-card"
+                  className="testimonial-card testimonial-carousel-card reveal-item"
                   key={testimonial.id}
                   aria-hidden={testimonialIndex !== index}
                   aria-label={`Depoimento ${index + 1} de 3`}

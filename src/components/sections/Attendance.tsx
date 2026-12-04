@@ -17,7 +17,7 @@ export function Attendance() {
           <p>Encontre a modalidade que faz sentido para o seu momento.</p>
         </div>
         <div className="location-grid">
-          <article className="location-place">
+          <article className="location-place reveal-item">
             <div className="presence-image">
               <img
                 className="presence-image-photo"
@@ -48,7 +48,7 @@ export function Attendance() {
               </div>
             </div>
           </article>
-          <article className="location-home">
+          <article className="location-home reveal-item">
             <House strokeWidth={1} className="large-house" />
             <span className="eyebrow">NO CONFORTO DA SUA CASA</span>
             <h3>

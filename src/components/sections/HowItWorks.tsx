@@ -42,7 +42,7 @@ export function HowItWorks() {
           style={{ listStyle: "none", marginBlockEnd: 0, padding: 0 }}
         >
           {processSteps.map((item, index) => (
-            <li className="process-step" key={item.title}>
+            <li className="process-step reveal-item" key={item.title}>
               <div className="step-top">
                 <span>0{index + 1}</span>
                 <item.icon strokeWidth={1.5} />
@@ -100,7 +100,7 @@ export function HowItWorks() {
             >
               {processSteps.map((item, index) => (
                 <li
-                  className="process-step process-carousel-step"
+                  className="process-step process-carousel-step reveal-item"
                   key={item.title}
                   aria-hidden={processStepIndex !== index}
                   aria-label={`Etapa ${index + 1} de ${processSteps.length}`}

@@ -81,56 +81,39 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   useEffect(() => {
-    const navigationEntry = performance.getEntriesByType("navigation")[0] as
-      | PerformanceNavigationTiming
-      | undefined;
-    const wasReloaded =
-      navigationEntry?.type === "reload" ||
-      (
-        "navigation" in performance &&
-        (performance as Performance & { navigation: { type: number } }).navigation.type === 1
-      );
+    if (
+      typeof IntersectionObserver === "undefined" ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return;
+    }
 
-    if (!wasReloaded) return;
-
-    const previousScrollRestoration = window.history.scrollRestoration;
-    window.history.scrollRestoration = "manual";
-    window.history.replaceState(
-      window.history.state,
-      "",
-      `${window.location.pathname}${window.location.search}`,
-    );
-
-    const resetToHero = () => window.scrollTo({ top: 0, left: 0, behavior: "auto" });
-    resetToHero();
-    let secondAnimationFrame: number | undefined;
-    const animationFrame = requestAnimationFrame(() => {
-      resetToHero();
-      secondAnimationFrame = requestAnimationFrame(resetToHero);
-    });
-
-    return () => {
-      cancelAnimationFrame(animationFrame);
-      if (secondAnimationFrame !== undefined) {
-        cancelAnimationFrame(secondAnimationFrame);
-      }
-      window.history.scrollRestoration = previousScrollRestoration;
-    };
-  }, []);
-
-  useEffect(() => {
+    const revealRoot = document.documentElement;
+    let revealReady = false;
     const observer = new IntersectionObserver(
-      (entries) =>
+      (entries) => {
+        if (entries.length > 0 && !revealReady) {
+          revealRoot.classList.add("reveal-ready");
+          revealReady = true;
+        }
+
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("is-visible");
             observer.unobserve(entry.target);
           }
-        }),
+        });
+      },
       { threshold: 0.08 },
     );
-    document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
-    return () => observer.disconnect();
+    document
+      .querySelectorAll(".reveal, .reveal-item")
+      .forEach((element) => observer.observe(element));
+
+    return () => {
+      observer.disconnect();
+      revealRoot.classList.remove("reveal-ready");
+    };
   }, []);
 
   return (

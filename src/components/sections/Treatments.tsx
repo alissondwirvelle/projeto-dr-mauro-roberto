@@ -47,7 +47,7 @@ export function Treatments() {
         </div>
         <div className="treatment-grid">
           {treatments.map((item, index) => (
-            <article className="treatment-card" key={item.title}>
+            <article className="treatment-card reveal-item" key={item.title}>
               <div className="treatment-card-top">
                 <item.icon strokeWidth={1.4} />
                 <span>0{index + 1}</span>
@@ -58,7 +58,7 @@ export function Treatments() {
             </article>
           ))}
         </div>
-        <div className="home-treatment">
+        <div className="home-treatment reveal-item">
           <div className="home-treatment-icon" aria-hidden="true">
             <House strokeWidth={1.4} />
             <Plus strokeWidth={1.5} />
