@@ -1,24 +1,55 @@
-# Esboço Dr Mauro Roberto
+# Mauro Roberto — Fisioterapia
 
-Implement exactly the screenshot and nothing else
+Site institucional de página única (*one-page*), com estrutura de landing page e foco na apresentação dos serviços e conversão de visitantes em contatos pelo WhatsApp.
 
-This project was built with [Lovable](https://lovable.dev).
+**Site publicado:** https://maurorobertofisio.com.br  
+**Página de bio:** https://maurorobertofisio.com.br/bio/
 
-## Build with Lovable
+## Tecnologias
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/6ff46940-c9f0-49e3-a1b4-f96f0e6b221d).
+- React
+- TypeScript
+- Vite
+- TanStack Start
+- Nitro
+- CSS
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Funcionalidades
 
-## Development
+- Layout responsivo para dispositivos móveis, tablets e desktops.
+- Apresentação profissional e dos tratamentos oferecidos.
+- Informações sobre modalidades e regiões de atendimento.
+- Seção de depoimentos.
+- Integração com WhatsApp para contato.
+- Página de bio personalizada para acesso pelo Instagram.
+- SEO básico e dados estruturados para mecanismos de busca.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Desenvolvimento local
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+**Pré-requisitos:** Node.js e npm.
+
+Clone o repositório e instale as dependências:
+
+```bash
+git clone URL_DO_REPOSITORIO
+cd NOME_DO_PROJETO
+npm install
+```
+
+Inicie o servidor de desenvolvimento:
+
+```bash
 npm run dev
 ```
+
+## Build de produção
+
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```
+
+## Publicação
+
+O projeto está hospedado na Netlify, com integração ao GitHub para publicação automática após atualizações na branch principal (`main`).
